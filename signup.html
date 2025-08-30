@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+<body>
+  <!-- Đăng ký -->
+   <html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sign-up">
+      <div class="div">
+        <div class="overlap-group">
+          <img class="untitled-artwork" src="img/untitled-artwork-37-2.png" />
+          <div class="rectangle"></div>
+          <div class="text-wrapper">Home</div>
+          <div class="text-wrapper-2">ChatbotAI</div>
+          <div class="text-wrapper-3">Pomodoro</div>
+          <div class="text-wrapper-4">To-do list</div>
+          <img class="image" src="img/image-12.png" />
+          <div class="text"></div>
+          <div class="rectangle-2"></div>
+          <div class="rectangle-3"></div>
+          <div class="text-wrapper-5">Email:</div>
+          <div class="text-wrapper-6">Mật khẩu:</div>
+          <div class="rectangle-4"></div>
+          <div class="rectangle-5"></div>
+          <p class="p">Bạn chưa có tài khoản? Đăng ký ngay</p>
+          <p class="text-wrapper-7">Bạn đã có tài khoản? Đăng nhập</p>
+          <div class="rectangle-6"></div>
+          <div class="text-wrapper-8">Home</div>
+          <div class="text-wrapper-9">ChatbotAI</div>
+          <div class="text-wrapper-10">Pomodoro</div>
+          <div class="text-wrapper-11">To-do list</div>
+          <img class="img" src="img/image-23.png" />
+          <div class="rectangle-7"></div>
+          <div class="rectangle"></div>
+          <div class="text-wrapper-12">Trang chủ</div>
+          <div class="text-wrapper-12">Trang chủ</div>
+          <div class="text-wrapper-13">ChatbotAI</div>
+          <div class="text-wrapper-13">ChatbotAI</div>
+          <div class="text-wrapper-14">Pomodoro</div>
+          <div class="text-wrapper-14">Pomodoro</div>
+          <div class="text-wrapper-15">To-do list</div>
+          <img class="untitled-artwork-2" src="img/untitled-artwork-42-removebg-preview-5.png" />
+        </div>
+        <img class="text-on-a-path" src="img/text-on-a-path.svg" />
+      </div>
+    </div>
+  </body>
+</html>
+  <div id="signupDiv" class="container">
+    <h2>Đăng ký</h2>
+    <input type="email" id="signupEmail" placeholder="Email"><br>
+    <input type="password" id="signupPassword" placeholder="Mật khẩu"><br>
+    <button id="signupBtn">Đăng ký</button>
+    <p>Đã có tài khoản? <a href="#" id="goLogin">Đăng nhập</a></p>
+    <script type="module">
+  import {auth} from "./firebase-config.js";
+  import { createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+  document.getElementById("signupBtn").addEventListener("click", async ()); {
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value; }
+    try {
+      await createUserWithEmailAndPassword(auth, email, password);
+      alert("Đăng ký thành công!");
+      window.location.href = "index.html";
+    } catch (err) {
+      alert(alert("Lỗi:" + err.message))
+;};
+</script>
+  </div>
+  <script src="index.js" defer></script>
+</body>
+

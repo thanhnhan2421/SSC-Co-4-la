@@ -1,0 +1,326 @@
+/* style.css */
+.home {
+  background-color: #ffffff;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  width: 100vw;
+}
+
+.home .overlap-group-wrapper {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 1440px;
+  height: 1024px;
+}
+
+.home .overlap-group {
+  position: relative;
+  width: 1465px;
+  height: 1026px;
+  left: -25px;
+}
+
+.home .rectangle {
+  position: absolute;
+  width: 1464px;
+  height: 121px;
+  top: 0;
+  left: 0;
+  background-color: #81b3dc;
+}
+
+.home .image {
+  position: absolute;
+  width: 231px;
+  height: 121px;
+  top: 0;
+  left: 1234px;
+  aspect-ratio: 1.91;
+  object-fit: cover;
+}
+
+.home .text-wrapper {
+  position: absolute;
+  width: 224px;
+  top: 27px;
+  left: 102px;
+  font-family: "Coming Soon-Regular", Helvetica;
+  font-weight: 400;
+  color: #fdf7f7;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.home .div {
+  position: absolute;
+  width: 277px;
+  top: 27px;
+  left: 342px;
+  font-family: "Coming Soon-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.home .text-wrapper-2 {
+  position: absolute;
+  width: 289px;
+  top: 25px;
+  left: 630px;
+  font-family: "Coming Soon-Regular", Helvetica;
+  font-weight: 400;
+  color: #fdfdfd;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.home .text-wrapper-3 {
+  position: absolute;
+  width: 253px;
+  top: 27px;
+  left: 934px;
+  font-family: "Coming Soon-Regular", Helvetica;
+  font-weight: 400;
+  color: #faf5f2;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.home .rectangle-2 {
+  position: absolute;
+  width: 406px;
+  height: 905px;
+  top: 121px;
+  left: 23px;
+  background-color: #d5efff;
+  transform: rotate(0.12deg);
+}
+
+.home .text-wrapper-4 {
+  top: 140px;
+  left: 120px;
+  position: absolute;
+  font-family: "Coming Soon-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.home .rectangle-3 {
+  position: absolute;
+  width: 370px;
+  height: 70px;
+  top: 346px;
+  left: 39px;
+  background-color: #a1d1ff;
+  border-radius: 20px;
+}
+
+.home .rectangle-4 {
+  position: absolute;
+  width: 370px;
+  height: 70px;
+  top: 444px;
+  left: 39px;
+  background-color: #a1d1ff;
+  border-radius: 20px;
+}
+
+.home .rectangle-5 {
+  position: absolute;
+  width: 370px;
+  height: 70px;
+  top: 541px;
+  left: 38px;
+  background-color: #a1d1ff;
+  border-radius: 20px;
+}
+
+.home .rectangle-6 {
+  position: absolute;
+  width: 370px;
+  height: 70px;
+  top: 632px;
+  left: 39px;
+  background-color: #a1d1ff;
+  border-radius: 20px;
+}
+
+.home .text-wrapper-5 {
+  position: absolute;
+  top: 354px;
+  left: 56px;
+  font-family: "Coming Soon-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.home .text-wrapper-6 {
+  position: absolute;
+  top: 638px;
+  left: 53px;
+  font-family: "Coming Soon-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.home .text-wrapper-7 {
+  position: absolute;
+  width: 344px;
+  top: 455px;
+  left: 53px;
+  font-family: "Coming Soon-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.home .text-wrapper-8 {
+  width: 115px;
+  top: 550px;
+  left: 53px;
+  position: absolute;
+  font-family: "Coming Soon-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.home .ellipse {
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  top: 204px;
+  left: 149px;
+}
+
+.home .rectangle-7 {
+  position: absolute;
+  width: 28px;
+  height: 183px;
+  top: 417px;
+  left: 425px;
+  background-color: #a1d1ff;
+  border-radius: 40px;
+}
+
+.home .text-wrapper-9 {
+  position: absolute;
+  width: 245px;
+  top: 481px;
+  left: 430px;
+  font-family: "Cute Font-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+.layout {
+  display: flex;
+  transition: all 0.3s ease;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #f0f0f0;
+  padding: 15px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.sidebar.hidden {
+  transform: translateX(-100%);
+}
+
+/* Nút toggle */
+#toggleSidebar {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 100;
+  background: #4cafef;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Nội dung chính */
+.main {
+  flex: 1;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+/* Khi sidebar đóng → main full width */
+.fullscreen {
+  flex: 1 1 100%;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #74b9ff;
+  padding: 10px;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+}
+
+.sidebar-alt {
+  background: #dfefff;
+  padding: 15px;
+  width: 200px;
+  min-height: 100vh;
+}
+
+.sidebar button {
+  display: block;
+  margin: 10px 0;
+  width: 100%;
+  padding: 8px;
+  background: #74b9ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}

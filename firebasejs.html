@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+<!-- Firebase JS -->
+  <script type="module">
+    import { auth } from "./firebase-config.js";
+    import {
+      createUserWithEmailAndPassword,
+      signInWithEmailAndPassword,
+      signOut,
+      onAuthStateChanged
+    } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+    // Gán biến DOM
+    const signupDiv = document.getElementById("signupDiv");
+    const loginDiv = document.getElementById("loginDiv");
+    const homeDiv = document.getElementById("homeDiv");
+
+    // Chuyển form
+    document.getElementById("goLogin").addEventListener("click", () => {
+      signupDiv.classList.add("hidden");
+      loginDiv.classList.remove("hidden");
+    });
+
+    document.getElementById("goSignup").addEventListener("click", () => {
+      loginDiv.classList.add("hidden");
+      signupDiv.classList.remove("hidden");
+    });
+    // Đăng nhập
+    document.getElementById("loginBtn").addEventListener("click", async () => {
+      const email = document.getElementById("loginEmail").value;
+      const password = document.getElementById("loginPassword").value;
+      try {
+        await signInWithEmailAndPassword(auth, email, password);
+        alert("Đăng nhập thành công!");
+      } catch (err) {
+        alert(err.message);
+      }
+    });
+
+    // Đăng xuất
+    document.getElementById("logoutBtn").addEventListener("click", async () => {
+      await signOut(auth);
+    });
+
+    // Theo dõi trạng thái user
+    onAuthStateChanged(auth, (user) => {
+      if (user) {
+        signupDiv.classList.add("hidden");
+        loginDiv.classList.add("hidden");
+        homeDiv.classList.remove("hidden");
+      } else {
+        homeDiv.classList.add("hidden");
+        loginDiv.classList.add("hidden");
+        signupDiv.classList.remove("hidden");
+      }
+    });
+  </script>
+    <script src="index.js" defer></script>
+  </body>
